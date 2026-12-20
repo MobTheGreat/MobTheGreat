@@ -10,4 +10,8 @@ These are write-ups of my automation and security projects. Each one covers the 
 
 **[Alert Intake Flows](https://github.com/MobTheGreat/alert-intake-flows)**: Power Automate flows written as Python code that turn alert emails into tracked rows, daily reports, and health checks, with an offline test engine.
 
+**[Internet Exposure Tracker](https://github.com/MobTheGreat/shodan-teams-harness)**: a passive tracker that watches public IP addresses in Shodan and posts alert and digest cards to Teams.
+
+**[Threat Intelligence Dashboard](https://github.com/MobTheGreat/threat-intel-dashboard)**: a dashboard for tracking threat intelligence reporting, shown with sample data.
+
 More projects are on the way.
